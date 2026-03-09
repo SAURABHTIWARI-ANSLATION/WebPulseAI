@@ -1,0 +1,33 @@
+{
+  "name": "webpulse-backend",
+  "version": "1.0.0",
+  "description": "WebPulse AI Backend API",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "bullmq": "^5.70.2",
+    "cheerio": "^1.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.2.0",
+    "firebase-admin": "^12.0.0",
+    "groq-sdk": "^0.37.0",
+    "helmet": "^7.1.0",
+    "ioredis": "^5.10.0",
+    "morgan": "^1.10.0",
+    "node-cron": "^4.2.1",
+    "puppeteer": "^21.11.0",
+    "resend": "^6.9.3",
+    "uuid": "^9.0.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0",
+    "redis-memory-server": "^0.16.0"
+  }
+}
